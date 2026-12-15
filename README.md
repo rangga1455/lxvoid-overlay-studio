@@ -1,48 +1,84 @@
-<img src="docs/images/lxvoid-logo.png" alt="Logo galaksi Lxvoid" width="80" height="80">
+<p align="center">
+  <img src="docs/images/lxvoid-logo.png" alt="Logo galaksi Lxvoid" width="112" height="112">
+</p>
 
-# Lxvoid Overlay Studio
+<h1 align="center">Lxvoid Overlay Studio</h1>
 
-Overlay karakter 2D untuk OBS dan TikTok LIVE Studio. Impor gambar karakter, atur rig lengannya, lalu gunakan keyboard, mouse, dan mikrofon untuk menggerakkannya. Studio berjalan lokal di Windows.
+<p align="center"><strong>Overlay karakter 2D untuk OBS dan TikTok LIVE Studio.</strong><br>
+Bawa karakter sendiri, atur rig lengannya, dan gerakkan dengan keyboard, mouse, dan mikrofon.</p>
 
-**Windows x64 · Beta · by rasyhz**
+<p align="center">
+  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/tag/v0.2.0-beta.2"><img src="https://img.shields.io/badge/Beta-v0.2.0--beta.2-9c3949" alt="Versi 0.2.0-beta.2"></a>
+  <img src="https://img.shields.io/badge/Windows-x64-2864a8" alt="Windows x64">
+  <img src="https://img.shields.io/badge/Backend-Rust-383b45" alt="Backend Rust">
+</p>
 
-[**Unduh Setup.exe (39 MB)**](https://github.com/rangga1455/lxvoid-overlay-studio/releases/download/v0.2.0-beta.2/Lxvoid-Overlay-Studio-v0.2.0-beta.2-Setup.exe) · [Catatan Beta v0.2.0-beta.2](https://github.com/rangga1455/lxvoid-overlay-studio/releases/tag/v0.2.0-beta.2) · [Laporkan kendala](https://github.com/rangga1455/lxvoid-overlay-studio/issues)
+<p align="center">
+  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/download/v0.2.0-beta.2/Lxvoid-Overlay-Studio-v0.2.0-beta.2-Setup.exe"><strong>Unduh Setup.exe (39 MB)</strong></a> ·
+  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/tag/v0.2.0-beta.2">Catatan Beta</a> ·
+  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/issues">Laporkan kendala</a>
+</p>
 
-![Pratinjau Lxvoid Overlay Studio dengan karakter contoh biru di depan keyboard dan mouse, serta panel Karakter di kanan](docs/images/studio.png)
+![Lxvoid Overlay Studio dengan karakter contoh biru, keyboard, mouse, dan panel Karakter](docs/images/studio.png)
 
-*Studio: karakter contoh biru bisa dipakai untuk mencoba kontrol di pratinjau tanpa menyiapkan proyek.*
+<p align="center"><sub>Karakter contoh biru siap dicoba di pratinjau. Untuk menampilkan karakter di siaran, pakai rig dari Lab atau impor proyek sendiri.</sub></p>
 
-## Mulai dalam tiga langkah
+**[Fitur](#fitur) · [Instalasi](#instalasi) · [Auto-Rig Lab](#auto-rig-lab) · [OBS & TikTok](#obs-dan-tiktok-live-studio) · [Pemecahan masalah](#pemecahan-masalah)**
 
-1. **Pasang.** Jalankan `Setup.exe`, lalu buka **Lxvoid Overlay Studio Rust Beta** dari menu Start. Tidak perlu membuka file `.cmd`. Studio menggunakan Microsoft Edge; TikTok Capture menggunakan WebView2.
-2. **Siapkan karakter.** Buka **Karakter → Auto-Rig Lab**, lalu pilih gambar PNG/JPG atau coba gambar contoh Lab. Gunakan Auto Rig untuk titik awal, sesuaikan sendi bila perlu, uji gerak, lalu pilih **Pakai di Studio**. Simpan sebagai preset jika ingin memakainya lagi.
-3. **Siapkan input dan output.** Di **Audio**, pilih dan aktifkan mikrofon untuk lip-sync. Di **Input game**, pilih jendela game kalau ingin menguji respons keyboard dan mouse saat bermain. Buka **Siaran → Nyalakan server** untuk mengirim output.
+## Fitur
+
+| Fitur | Yang bisa dilakukan |
+| --- | --- |
+| **Auto-Rig Lab** | Mulai dari PNG/JPG, deteksi titik sendi awal, atau atur bahu, siku, dan pergelangan secara manual. Cerminkan sendi dan bandingkan preset di pose yang sama. |
+| **Keyboard dan mouse** | Coba gerakan tangan di pratinjau. Untuk input saat bermain, pilih jendela game di menu **Input game**. |
+| **Lip-sync lokal** | Pilih mikrofon, uji suara langsung, dan atur respons mulut untuk vokal A/I/U/E/O. Fitur tes suara tidak merekam atau mengunggah audio. |
+| **Preset dan draf** | Simpan rig sebagai preset, pilih preset pembuka, lanjutkan draf, atau ekspor cadangan preset. Proyek rig bisa diimpor lagi sebagai `.lxrig.json`. |
+| **Output siaran** | Gunakan Browser Source transparan untuk OBS, atau jendela TikTok Capture dengan chroma key. Server output baru aktif saat lo menyalakannya. |
+
+## Instalasi
+
+**Yang dibutuhkan:** Windows x64 dan Microsoft Edge. TikTok Capture menggunakan WebView2. OBS atau TikTok LIVE Studio hanya diperlukan kalau lo ingin menambahkan overlay ke aplikasi tersebut.
+
+1. Unduh [Setup.exe untuk Windows x64](https://github.com/rangga1455/lxvoid-overlay-studio/releases/download/v0.2.0-beta.2/Lxvoid-Overlay-Studio-v0.2.0-beta.2-Setup.exe) dari GitHub Releases dan jalankan. Tidak perlu membuka `.cmd`.
+2. Buka **Lxvoid Overlay Studio Rust Beta** dari menu Start. Instalasi Rust Beta terpisah dari Beta desktop lama.
+3. Coba karakter contoh di pratinjau. Kalau mau pakai karakter sendiri, lanjut ke **Karakter → Buka Auto-Rig Lab**. Untuk mencoba suara, buka **Audio**, pilih mic, lalu aktifkan.
+
+> Installer Beta belum ditandatangani dan update otomatis belum aktif. Versi baru dipasang lewat [GitHub Releases](https://github.com/rangga1455/lxvoid-overlay-studio/releases).
 
 ## Auto-Rig Lab
 
-![Auto-Rig Lab di langkah Uji gerak, dengan pratinjau karakter dan kontrol sendi lengan](docs/images/auto-rig-lab.png)
+![Auto-Rig Lab pada tahap Uji gerak, dengan titik bahu, siku, dan pergelangan pada karakter contoh bawaan](docs/images/auto-rig-lab.png)
 
-*Contoh bawaan Auto-Rig Lab: cek bahu, siku, dan pergelangan di beberapa pose sebelum memakai rig. Preset yang disimpan bisa dipakai lagi di Studio.*
+**Buka gambar → Atur sendi → Uji gerak.** Untuk pertama kali, pilih **Pakai Contoh** di Lab atau buka PNG/JPG sendiri. Gunakan Auto Rig sebagai titik awal, rapikan sendi yang belum pas, lalu cek beberapa pose. Pilih **Simpan preset** kalau mau melanjutkan nanti atau **Pakai di Studio** kalau hasilnya sudah siap. Kalau pratinjau terlihat bagus saat diam, tetap cek bahu dan pergelangan saat lengan menekuk.
 
-Lab mendukung deteksi awal sendi, penyetelan manual, pencerminan sendi, perbandingan preset, penyimpanan draf, dan cadangan preset lokal. Studio juga menyediakan lip-sync vokal **A/I/U/E/O** serta **Tes Suara Langsung**. Analisis suara dan tes mic berjalan di perangkat, tanpa merekam atau mengunggah audio.
+## OBS dan TikTok LIVE Studio
 
-## Pasang ke OBS atau TikTok LIVE Studio
+![Panel Siaran dengan tombol Nyalakan server, daftar pemeriksaan koneksi, URL OBS, dan kontrol TikTok Capture](docs/images/siaran.png)
 
-![Menu Siaran dengan server output nonaktif, pemeriksaan sambungan, tombol salin URL OBS, dan tombol TikTok Capture](docs/images/siaran.png)
+1. Pastikan rig sudah dipakai di Studio. Dari menu **Siaran**, klik **Nyalakan server**. Ini hanya menyiapkan output lokal, bukan memulai live.
+2. Tambahkan sumber sesuai aplikasi:
 
-*Siaran: server output mati setiap Studio baru dibuka. Menyalakannya hanya menyiapkan output lokal, bukan memulai live.*
+   | Aplikasi | Jenis sumber | Pengaturan |
+   | --- | --- | --- |
+   | **OBS Studio** | [Browser Source](https://obsproject.com/kb/browser-source) | Klik **Salin URL OBS**, tempel URL, lalu atur ukuran **900 × 700**. Latar transparan didukung. |
+   | **TikTok LIVE Studio** | **Window Capture** | Klik **Buka TikTok Capture**, pilih jendela **Lxvoid TikTok Capture**, lalu pakai **Chroma Key** untuk menghilangkan hijau. Jangan gunakan **Add Link**. |
 
-| Aplikasi | Cara menambahkan overlay |
+3. Biarkan Studio terbuka selama output dipakai. Gunakan **Cek siap siaran** untuk lihat apakah rig, input game, dan sambungan output lokal terdeteksi. Status terhubung bukan tanda sedang live.
+
+## Pemecahan masalah
+
+| Gejala | Yang perlu dicek |
 | --- | --- |
-| **OBS Studio** | Setelah server dinyalakan, klik **Salin URL OBS**. Buat [Browser Source](https://obsproject.com/kb/browser-source), tempel URL, lalu atur ukuran **900 × 700**. Output mendukung latar transparan. |
-| **TikTok LIVE Studio** | Setelah server dinyalakan, klik **Buka TikTok Capture**. Di TikTok LIVE Studio pilih **Window Capture**, bukan **Add Link**, lalu pilih jendela **Lxvoid TikTok Capture**. Gunakan Chroma Key untuk menghilangkan latar hijau. |
+| **OBS kosong atau URL lama tidak berfungsi** | Nyalakan server, salin lagi URL dari Studio, lalu tempel ke Browser Source. |
+| **Yang muncul cuma meja** | Contoh biru saat startup hanya untuk pratinjau. Buka rig sendiri atau pilih **Pakai di Studio** dari Lab. |
+| **Tangan tidak merespons saat main** | Di **Input game**, pilih jendela game yang sedang dipakai. Cek apakah inputnya terdeteksi di **Siaran**. |
+| **TikTok menolak URL atau masih ada latar hijau** | Pakai **Window Capture**, bukan **Add Link**. Pilih jendela Capture yang masih terbuka, lalu atur Chroma Key. |
+| **Mulut tidak bereaksi atau mic salah** | Pilih perangkat yang benar di **Audio**, aktifkan kembali, dan lihat meter suara. Pakai headset saat mencoba **Tes Suara Langsung** agar suara tidak memantul ke mic. |
 
-Biarkan Studio terbuka selama output dipakai. Kalau OBS kosong, periksa apakah server aktif dan salin ulang URL yang sekarang ditampilkan Studio. Kalau yang tampil hanya meja, gunakan rig dari Lab atau impor proyek `.lxrig.json`: karakter contoh saat pertama membuka Studio hanya untuk pratinjau.
+## Status Beta dan bantuan
 
-## Catatan Beta
+Repo ini berisi dokumentasi dan unduhan Beta, bukan kode sumber Studio. Backend Studio dan deteksi awal rig berjalan lokal. Aset karakter privat tidak disertakan di installer publik.
 
-- Installer Windows belum ditandatangani dan kanal update otomatis belum aktif. Unduh versi terbaru hanya dari [GitHub Releases](https://github.com/rangga1455/lxvoid-overlay-studio/releases).
-- Jika menemukan bug, sertakan versi aplikasi, langkah untuk mengulangnya, serta hasil yang seharusnya dan yang muncul. Jangan sertakan aset privat, data akun, atau rekaman mic di laporan publik.
+Kalau ada masalah, [buka issue](https://github.com/rangga1455/lxvoid-overlay-studio/issues) dan sertakan versi Beta, versi Windows, langkah untuk mengulangi masalah, serta hasil yang muncul. Tambahkan screenshot bila membantu, tanpa data akun, rekaman mic, atau aset privat.
 
 Dibuat oleh **rasyhz**.
-
