@@ -8,14 +8,14 @@
 Bawa karakter sendiri, atur rig lengannya, dan gerakkan dengan keyboard, mouse, dan mikrofon.</p>
 
 <p align="center">
-  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/tag/v0.2.0-beta.2"><img src="https://img.shields.io/badge/Beta-v0.2.0--beta.2-9c3949" alt="Versi 0.2.0-beta.2"></a>
+  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/tag/v0.2.1-beta.3"><img src="https://img.shields.io/badge/Beta-v0.2.1--beta.3-9c3949" alt="Versi 0.2.1-beta.3"></a>
   <img src="https://img.shields.io/badge/Windows-x64-2864a8" alt="Windows x64">
   <img src="https://img.shields.io/badge/Backend-Rust-383b45" alt="Backend Rust">
 </p>
 
 <p align="center">
-  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/download/v0.2.0-beta.2/Lxvoid-Overlay-Studio-v0.2.0-beta.2-Setup.exe"><strong>Unduh Setup.exe (39 MB)</strong></a> ·
-  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/tag/v0.2.0-beta.2">Catatan Beta</a> ·
+  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/download/v0.2.1-beta.3/Lxvoid-Overlay-Studio-v0.2.1-beta.3-x64.msi"><strong>Unduh MSI (Windows x64)</strong></a> ·
+  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/tag/v0.2.1-beta.3">Catatan Beta</a> ·
   <a href="https://github.com/rangga1455/lxvoid-overlay-studio/issues">Laporkan kendala</a>
 </p>
 
@@ -39,11 +39,11 @@ Bawa karakter sendiri, atur rig lengannya, dan gerakkan dengan keyboard, mouse, 
 
 **Yang dibutuhkan:** Windows x64 dan Microsoft Edge. TikTok Capture menggunakan WebView2. OBS atau TikTok LIVE Studio hanya diperlukan kalau lo ingin menambahkan overlay ke aplikasi tersebut.
 
-1. Unduh [Setup.exe untuk Windows x64](https://github.com/rangga1455/lxvoid-overlay-studio/releases/download/v0.2.0-beta.2/Lxvoid-Overlay-Studio-v0.2.0-beta.2-Setup.exe) dari GitHub Releases dan jalankan. Tidak perlu membuka `.cmd`.
+1. Unduh [MSI untuk Windows x64](https://github.com/rangga1455/lxvoid-overlay-studio/releases/download/v0.2.1-beta.3/Lxvoid-Overlay-Studio-v0.2.1-beta.3-x64.msi) dari GitHub Releases dan jalankan. Tidak perlu membuka `.cmd`.
 2. Buka **Lxvoid Overlay Studio Rust Beta** dari menu Start. Instalasi Rust Beta terpisah dari Beta desktop lama.
 3. Coba karakter contoh di pratinjau. Kalau mau pakai karakter sendiri, lanjut ke **Karakter → Buka Auto-Rig Lab**. Untuk mencoba suara, buka **Audio**, pilih mic, lalu aktifkan.
 
-> Installer Beta belum ditandatangani dan update otomatis belum aktif. Versi baru dipasang lewat [GitHub Releases](https://github.com/rangga1455/lxvoid-overlay-studio/releases).
+> Installer MSI belum ditandatangani untuk Windows. Pengguna v0.2.1 beta.2 bisa memperbarui lewat **Cek Update → Unduh & Restart**. Kalau Windows memblokir installer, pakai edisi Microsoft Store tanpa mengubah pengaturan keamanan.
 
 ## Auto-Rig Lab
 
@@ -61,7 +61,7 @@ Bawa karakter sendiri, atur rig lengannya, dan gerakkan dengan keyboard, mouse, 
    | Aplikasi | Jenis sumber | Pengaturan |
    | --- | --- | --- |
    | **OBS Studio** | [Browser Source](https://obsproject.com/kb/browser-source) | Klik **Salin URL OBS**, tempel URL, lalu atur ukuran **900 × 700**. Latar transparan didukung. |
-   | **TikTok LIVE Studio** | **Window Capture** | Klik **Buka TikTok Capture**, pilih jendela **Lxvoid TikTok Capture**, lalu pakai **Chroma Key** untuk menghilangkan hijau. Jangan gunakan **Add Link**. |
+   | **TikTok LIVE Studio** | **Window Capture** | Klik **Buka TikTok Capture**, pilih jendela **Lxvoid TikTok Capture**, lalu pakai **Chroma Key** hanya kalau memilih layar hijau. Warna, preset, dan gambar latar kustom dari Studio juga tampil di Capture. Jangan gunakan **Add Link**. |
 
 3. Biarkan Studio terbuka selama output dipakai. Gunakan **Cek siap siaran** untuk lihat apakah rig, input game, dan sambungan output lokal terdeteksi. Status terhubung bukan tanda sedang live.
 
@@ -72,7 +72,7 @@ Bawa karakter sendiri, atur rig lengannya, dan gerakkan dengan keyboard, mouse, 
 | **OBS kosong atau URL lama tidak berfungsi** | Nyalakan server, salin lagi URL dari Studio, lalu tempel ke Browser Source. |
 | **Yang muncul cuma meja** | Contoh biru saat startup hanya untuk pratinjau. Buka rig sendiri atau pilih **Pakai di Studio** dari Lab. |
 | **Tangan tidak merespons saat main** | Di **Input game**, pilih jendela game yang sedang dipakai. Cek apakah inputnya terdeteksi di **Siaran**. |
-| **TikTok menolak URL atau masih ada latar hijau** | Pakai **Window Capture**, bukan **Add Link**. Pilih jendela Capture yang masih terbuka, lalu atur Chroma Key. |
+| **TikTok menolak URL atau masih ada latar hijau** | Pakai **Window Capture**, bukan **Add Link**. Pilih jendela Capture yang masih terbuka. Jika memakai layar hijau, atur Chroma Key di TikTok LIVE Studio. |
 | **Mulut tidak bereaksi atau mic salah** | Pilih perangkat yang benar di **Audio**, aktifkan kembali, dan lihat meter suara. Pakai headset saat mencoba **Tes Suara Langsung** agar suara tidak memantul ke mic. |
 
 ## Status Beta dan bantuan
