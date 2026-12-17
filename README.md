@@ -8,14 +8,14 @@
 Bawa karakter sendiri, atur rig lengannya, dan gerakkan dengan keyboard, mouse, dan mikrofon.</p>
 
 <p align="center">
-  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/tag/v0.2.1-beta.4"><img src="https://img.shields.io/badge/Beta-v0.2.1--beta.4-9c3949" alt="Versi 0.2.1-beta.4"></a>
+  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/tag/v0.2.1-beta.5"><img src="https://img.shields.io/badge/Beta-v0.2.1--beta.5-9c3949" alt="Versi 0.2.1-beta.5"></a>
   <img src="https://img.shields.io/badge/Windows-x64-2864a8" alt="Windows x64">
   <img src="https://img.shields.io/badge/Backend-Rust-383b45" alt="Backend Rust">
 </p>
 
 <p align="center">
-  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/download/v0.2.1-beta.4/Lxvoid-Overlay-Studio-v0.2.1-beta.4-x64.msi"><strong>Unduh MSI (Windows x64)</strong></a> ·
-  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/tag/v0.2.1-beta.4">Catatan Beta</a> ·
+  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/download/v0.2.1-beta.5/Lxvoid-Overlay-Studio-v0.2.1-beta.5-x64.msi"><strong>Unduh MSI (Windows x64)</strong></a> ·
+  <a href="https://github.com/rangga1455/lxvoid-overlay-studio/releases/tag/v0.2.1-beta.5">Catatan Beta</a> ·
   <a href="https://github.com/rangga1455/lxvoid-overlay-studio/issues">Laporkan kendala</a>
 </p>
 
@@ -39,7 +39,7 @@ Bawa karakter sendiri, atur rig lengannya, dan gerakkan dengan keyboard, mouse, 
 
 **Yang dibutuhkan:** Windows x64 dan Microsoft Edge. TikTok Capture menggunakan WebView2. OBS atau TikTok LIVE Studio hanya diperlukan kalau lo ingin menambahkan overlay ke aplikasi tersebut.
 
-1. Unduh [MSI untuk Windows x64](https://github.com/rangga1455/lxvoid-overlay-studio/releases/download/v0.2.1-beta.4/Lxvoid-Overlay-Studio-v0.2.1-beta.4-x64.msi) dari GitHub Releases dan jalankan. Tidak perlu membuka `.cmd`.
+1. Unduh [MSI untuk Windows x64](https://github.com/rangga1455/lxvoid-overlay-studio/releases/download/v0.2.1-beta.5/Lxvoid-Overlay-Studio-v0.2.1-beta.5-x64.msi) dari GitHub Releases dan jalankan. Tidak perlu membuka `.cmd`.
 2. Buka **Lxvoid Overlay Studio Rust Beta** dari menu Start. Instalasi Rust Beta terpisah dari Beta desktop lama.
 3. Coba karakter contoh di pratinjau. Kalau mau pakai karakter sendiri, lanjut ke **Karakter → Buka Auto-Rig Lab**. Untuk mencoba suara, buka **Audio**, pilih mic, lalu aktifkan.
 
